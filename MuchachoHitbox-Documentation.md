@@ -16,10 +16,6 @@ Retrieves an existing hitbox by its key.\
 
 ## Properties
 
-### .Active: boolean
-**Default:** false\
-Controls hitbox detection state
-
 ### .Size: Vector3 | number
 **Default:** Vector3.new(1, 1, 1)\
 Sets hitbox dimensions. Uses Vector3 for Box shape, number for Sphere shape
