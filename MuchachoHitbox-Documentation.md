@@ -6,7 +6,7 @@ Creates and returns a new Hitbox object.\
 
 # Functions
 
-## HitboxModule:GetHitbox(key: string)
+## HitboxModule:FindHitbox(key: string)
 Retrieves an existing hitbox by its key.\
 **Parameters:**
 - key (string): Unique identifier of the hitbox
